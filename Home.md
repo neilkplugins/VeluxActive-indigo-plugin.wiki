@@ -10,12 +10,15 @@ VELUX ACTIVE Blinds appear as dimmer devices
 
 # Plugin Menu Items
 
-None of these should be required in normal usage
+None of these should be required in normal usage, as authentication and token refresh is managed by the plugin.
 
 ## Write Config Information to the Event Log
 
 This simply dumps the authentication information into the event log, that may be useful for debugging
 
-## Re-authenticate with VELUX ACTIVE will do as it suggests, it will force a login to the Velux servers (editing the plugin configuration also does this)
+## Re-authenticate with VELUX ACTIVE 
 
-## Re-fresh token manually without logging in, you can do this if the token has expired because the server was not running (this is normally done automatically)
+This does as it suggests, it will force a login to the Velux servers (editing the plugin configuration also does this)
+
+## Re-fresh token manually (without re-authenticating)
+You can do this if the token has expired because the server was not running for a period of time (this is normally done automatically)
