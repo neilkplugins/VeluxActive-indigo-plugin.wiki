@@ -6,7 +6,7 @@ The plugin configuration is relatively simple, just requiring your VELUX ACTIVE 
 
 The API does not report device or room naming, so unfortunately you will need to identify your blind/window/shutter manually from the list of addresses in the pull down. The plugin should support multiple homes if you have them linked to your account but this is untested.
 
-VELUX ACTIVE Blinds appear as dimmer devices
+VELUX ACTIVE Blinds appear as dimmer device, "on" is open (100% of the light) and "off" is closed with 0%.
 
 # Plugin Menu Items
 
